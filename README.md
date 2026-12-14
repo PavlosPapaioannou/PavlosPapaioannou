@@ -1,4 +1,4 @@
-## Hi, I'm <Pavlos Papaioannou>
+## Hi, I'm Pavlos Papaioannou
 
 Civil engineer (National Technical University of Athens) working on
 **computational mechanics and earthquake engineering**: nonlinear finite
@@ -10,14 +10,19 @@ Developing **RCFrameLab**, a set of two Python projects built on **OpenSeesPy** 
 and assessment of multi-storey reinforced-concrete frame buildings.
 
 #### RCFrameLab – Elastic
-*Linear analysis and Eurocode design*
+*Linear seismic analysis and Eurocode design of RC frame buildings*
 
-Regular and set-back buildings are modelled as 3D linear-elastic frames with rigid floor diaphragms,
-cracked member stiffness and accidental mass eccentricity. Each model goes through gravity, modal,
-response spectrum and time history analysis, and the gravity and response spectrum results are combined
-into a single design envelope. Slabs, beams and columns are then reinforced according to **Eurocode 2**
-and **Eurocode 8**, including strong column – weak beam checks at the joints, capacity-design shear and
-confinement detailing of the columns.
+A Python and **OpenSeesPy** pipeline that takes a reinforced-concrete frame building from its geometry and
+loads to the reinforcement of its members. Regular and set-back buildings are modelled as 3D elastic frames
+with cracked stiffness, rigid joint offsets, rigid floor diaphragms and T- and L-beams with an effective
+flange width.
+
+- **Analysis:** gravity, modal, response spectrum (CQC) and linear time history.
+- **Design demand:** gravity and response spectrum results, enveloped over five accidental-eccentricity scenarios.
+- **Design to Eurocode 2 and Eurocode 8:** slabs, beams and columns, with strong column – weak beam checks,
+  capacity-design shear and column confinement.
+
+The final design is the starting point of the nonlinear model in **RCFrameLab – Inelastic**.
 
 #### RCFrameLab – Inelastic
 *Nonlinear analysis and seismic assessment*
