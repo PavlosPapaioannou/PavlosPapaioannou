@@ -25,13 +25,20 @@ flange width.
 The final design is the starting point of the nonlinear model in **RCFrameLab – Inelastic**.
 
 #### RCFrameLab – Inelastic
-*Nonlinear analysis and seismic assessment*
+*Nonlinear analysis and seismic assessment of the designed building*
 
-The designed building, with its final reinforcement, becomes a 3D fiber-section model with confined
-concrete, distributed plasticity and P-Δ effects. Pushover analyses are run in both horizontal directions
-with uniform, modal and triangular load patterns. Target displacements follow from the **N2 method**
-(EN 1998-1, Annex B), and the chord rotations of beams and columns are checked against the Damage
-Limitation, Significant Damage and Near Collapse limit states of **EN 1998-3**.
+The second half of the pipeline: it takes the building designed by **RCFrameLab – Elastic**, with its final reinforcement
+and confinement, and checks how it performs beyond the elastic range. The beams and columns become 3D fiber-section
+elements with mean material strengths, confined concrete, distributed plasticity and P-Δ effects.
+
+- **Model checks:** areas, reinforcement, masses, gravity loads and elastic periods are compared with the elastic
+  project before any nonlinear analysis.
+- **Analysis:** section moment–curvature, gravity, modal and pushover, with uniform, modal and triangular load
+  patterns in both horizontal directions and senses (12 cases).
+- **Seismic demand:** target displacements with the **N2 method** (EN 1998-1, Annex B) for three earthquake levels.
+- **Assessment to EN 1998-3:** chord rotations of beams and columns against the Damage Limitation, Significant Damage
+  and Near Collapse limit states.
+
 Next steps: nonlinear time history analysis and incremental dynamic analysis (IDA).
 
 ### Research interests
@@ -42,4 +49,4 @@ Stochastic mechanics & uncertainty quantification · Physics-informed neural net
 Python · MATLAB · Git
 
 ### Contact
-<p.papaioannou.ce@gmail.com> · [LinkedIn](<www.linkedin.com/in/pavlos-papaioannou>)
+<p.papaioannou.ce@gmail.com> · [LinkedIn](<https://www.linkedin.com/in/pavlos-papaioannou>)
