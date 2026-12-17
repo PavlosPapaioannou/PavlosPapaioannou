@@ -46,7 +46,7 @@ Finite element methods · Nonlinear structural analysis · Earthquake engineerin
 Stochastic mechanics & uncertainty quantification · Physics-informed neural networks
 
 ### Tools
-Python · MATLAB · Git
+Python · MATLAB · Git 
 
 ### Contact
-<p.papaioannou.ce@gmail.com> · [LinkedIn](<https://www.linkedin.com/in/pavlos-papaioannou>)
+<p.papaioannou.ce@gmail.com> · [LinkedIn](<https://www.linkedin.com/in/pavlos-papaioannou>) · [ORCID](https://orcid.org/0009-0001-2613-8521)
